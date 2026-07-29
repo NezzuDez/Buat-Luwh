@@ -1,0 +1,4 @@
+const button=document.getElementById('surpriseBtn');
+const letter=document.getElementById('letterSection');
+button.addEventListener('click',()=>{letter.classList.add('show');button.textContent='Pencet lagi biar ada confetti AWOKAWOKAWOK';createConfetti();});
+function createConfetti(){const colors=['#ff5ea8','#8b5cf6','#ffd166'];for(let i=0;i<18;i++){const p=document.createElement('span');p.className='confetti';p.style.left=Math.random()*100+'vw';p.style.top=-(10+Math.random()*30)+'px';const s=4+Math.random()*5;p.style.width=p.style.height=s+'px';p.style.background=colors[Math.floor(Math.random()*colors.length)];p.style.opacity='0.8';p.style.setProperty('--drift',(Math.random()-0.5)*70+'px');const d=1.4+Math.random()*0.7;p.style.animationDuration=d+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),d*1e3+120);}}

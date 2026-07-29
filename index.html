@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hadiah tipis tipis buat luwh</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <span class="balloon balloon-one">🎈</span>
+      <span class="balloon balloon-two">🎈</span>
+      <span class="balloon balloon-three">🎈</span>
+      <span class="balloon balloon-four">🎈</span>
+      <span class="balloon balloon-five">🎈</span>
+      <span class="balloon balloon-six">🎈</span>
+      <span class="balloon balloon-seven">🎈</span>
+      <span class="balloon balloon-eight">🎈</span>
+      <span class="flower flower-one">🌸</span>
+      <span class="flower flower-two">🌼</span>
+      <span class="flower flower-three">🌷</span>
+      <span class="flower flower-four">🌺</span>
+      <span class="flower flower-five">🌸</span>
+      <span class="flower flower-six">🌼</span>
+      <span class="flower flower-seven">🌷</span>
+      <span class="flower flower-eight">🌺</span>
+      <span class="flower flower-nine">🌸</span>
+      <span class="flower flower-ten">🌼</span>
+      <span class="flower flower-eleven">🌷</span>
+      <span class="flower flower-twelve">🌺</span>
+      <span class="flower flower-thirteen">🌸</span>
+      <span class="flower flower-fourteen">🌼</span>
+      <span class="flower flower-fifteen">🌷</span>
+      <span class="flower flower-sixteen">🌺</span>
+    </div>
+
+    <audio id="bgAudio" src="./Sounds/wave to earth - seasons (Lyrics).mp3" preload="auto" loop></audio>
+    <audio id="popAudio" src="./Sounds/confetti-pop-sound.mp3" preload="auto"></audio>
+    <audio id="yayAudio" src="./Sounds/yayying.mp3" preload="auto"></audio>
+
+    <main class="card" id="mainCard">
+      <section class="hero">
+        <p class="eyebrow">Hadiah Kecil Kecilan versi Gwah</p>
+        <h1>HAPPY BIRTHDAYY, BEVERLYY!!</h1>
+        <p class="subtext">
+          Semoga km suka yaaa dibuatin ginian WKWKWKWKWK, i hope you'll like it 😅
+
+        </p>
+        <button id="surpriseBtn">Pencet ini bang 🙏</button>
+      </section>
+    </main>
+
+    <section class="letter" id="letterSection">
+      <div class="letter-paper">
+        <p class="greeting">Dear Bev,</p>
+        <p>
+          Selamat ulang tahun yaaa, ga kerasa waktu begitu cepat berlalu, sekarang umur kamu dah +1 nieh berarti dah 18 kan yaaa, sudah legal WKWKWKWK, hari ini mungkin hari yang sangat spesial buat kamu, tapi maaf yaaa aku belum bisa ngasih kamu hadiah yang lebih baik dari iniii 😥
+        </p>
+        <P>
+          Tapi aku tetep bakal kasih kamu doa yang terbaik kokkk, semoga kamu selalu sehat, bahagia, dan sukses dalam segala hal yang kamu lakukan. Semoga semua impian dan harapanmu tercapai, dan semoga setiap hari dalam hidupmu dipenuhi dengan kebahagiaan 😊
+        </P>
+        <p>
+          Dannn jugaaa aku mau bilang terima kasih sebanyak banyaknya karena kamu udah jadi temen yang baik banget buat aku, selalu ada buat aku jugaaa, dan aku seneng banget bisa kenal sama kamu. Im sorry kalo aku kadang bikin kamu emosi/kesel 😞 semoga kamu maafin aku yahh
+        </p>
+        <p>
+          Sebenernya aku pengen hubungan kita ga sebatas di temenan aja, aku pengen kita bisa lebih dari ituu, tapi aku juga ngerti kalo ini bukan keputusan yang di buat sendiriann. Jadi aku cuma bisa berharap kamu juga ngerasa hal yang sama kaya aku, tapi kalo ga yaa aku tetep bakal jadi temen kamu kokkkk 😁
+        </p>
+        <p>
+          Lagian juga aku sudah pernah confess ke kamu tohh hehe, i'll always be by your side wherever you are. Gini gini aku ya kepikiran sama luwh, yaaa sesimpel nanya nanyain gimana harimu berjalan sudah cukup buat aku wkwkw, jangan kesel kesel ya kalo aku lagi mode kayak gini 🙏
+        </p>
+        <p>
+          I hope this day feels as warm and bright as your heart. You are the kind of person who makes ordinary moments feel magical, and I am so grateful for your friendship. May your birthday be filled with laughter, sweet surprises, and the happiest memories.
+        </p>
+        <p>
+          May this year bring you courage, calm, and countless reasons to smile. Keep shining, keep being wonderfully you, and remember that you deserve all the love in the world.
+        </p>
+        <p class="closing">With so much love and birthday hugs,<br />Your #1 Supporter</p>
+        <img class="letter-image" src="./images/1e44001b929a857b66b87ca63a0e1625.jpg" alt="Cute birthday illustration" />
+      </div>
+
+      <div class="quiz-trigger" id="quizTrigger">
+        <button id="quizBtn" class="quiz-trigger-btn">Ada Suprise Tambahan Buat Kamu Nieh</button>
+      </div>
+    </section>
+
+    <div class="video-overlay" id="videoOverlay">
+      <div class="video-card" id="videoCard">
+        <video id="surpriseVideo" class="video-player" autoplay playsinline controls preload="metadata">
+          <source id="videoSource" src="./Vids/ssstik.io_@jungwonssocks__1785331202808.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-actions">
+          <button class="video-continue-btn" id="nextVideoBtn">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="quiz-overlay" id="quizOverlay">
+      <div class="quiz-card" id="quizCard">
+        <div class="quiz-step active" id="quizStepQuestion">
+          <p class="quiz-question">Apakah anda suka dengan hadiah kecil kecil innieh 👉👈</p>
+          <div class="quiz-actions">
+            <button class="quiz-option" data-answer="yes">SUKA SEKALIEE</button>
+            <button class="quiz-option" data-answer="no">NO</button>
+          </div>
+        </div>
+
+        <div class="quiz-step" id="quizStepResponse">
+          <div class="quiz-response-box">
+            <p class="quiz-result" id="quizResult"></p>
+          </div>
+          <button class="quiz-close-btn" id="quizCloseBtn">Kembali</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const button = document.getElementById('surpriseBtn');
+      const letter = document.getElementById('letterSection');
+      const mainCard = document.getElementById('mainCard');
+      const audio = document.getElementById('bgAudio');
+      const popAudio = document.getElementById('popAudio');
+      const yayAudio = document.getElementById('yayAudio');
+      const quizTrigger = document.getElementById('quizTrigger');
+      const quizBtn = document.getElementById('quizBtn');
+      const videoOverlay = document.getElementById('videoOverlay');
+      const videoCard = document.getElementById('videoCard');
+      const surpriseVideo = document.getElementById('surpriseVideo');
+      const videoSource = document.getElementById('videoSource');
+      const nextVideoBtn = document.getElementById('nextVideoBtn');
+      const quizCard = document.getElementById('quizCard');
+      const quizOverlay = document.getElementById('quizOverlay');
+      const quizQuestionStep = document.getElementById('quizStepQuestion');
+      const quizResponseStep = document.getElementById('quizStepResponse');
+      const quizResult = document.getElementById('quizResult');
+      const quizCloseBtn = document.getElementById('quizCloseBtn');
+      const quizOptions = document.querySelectorAll('.quiz-option');
+      const videoPlaylist = [
+        { title: 'jngwonssocks', src: './Vids/ssstik.io_@jungwonssocks__1785331202808.mp4' },
+        { title: 'Spongebob', src: './Vids/Spongebob.mp4' },
+        { title: 'choocojelly', src: './Vids/ssstik.io_@choocojelly_1785331974991.mp4' },
+        { title: 'enychorona', src: './Vids/ssstik.io_@enychorona_1785331997973.mp4' },
+        { title: 'paiiii', src: './Vids/ssstik.io_@paiiii145_1785332014943.mp4' },
+        { title: 'snoopydupydoo', src: './Vids/ssstik.io_@snoopydupydoo_1785331954938.mp4' }
+      ];
+      let currentVideoIndex = 0;
+
+      function loadVideo(index) {
+        const video = videoPlaylist[index];
+        if (!video) return;
+        currentVideoIndex = index;
+        videoSource.src = video.src;
+        surpriseVideo.load();
+        surpriseVideo.play().catch(() => {});
+      }
+
+      button.addEventListener('click', () => {
+        letter.classList.add('show');
+        mainCard.style.display = 'none';
+        button.textContent = 'Pencet lagi biar ada confetti wkwkwkwk';
+        quizTrigger.classList.add('show');
+        audio.currentTime = 0;
+        audio.play().catch(() => {});
+        popAudio.currentTime = 0;
+        popAudio.play().catch(() => {});
+      });
+
+      quizBtn.addEventListener('click', () => {
+        videoOverlay.classList.add('show');
+        videoCard.classList.add('show');
+        quizTrigger.classList.remove('show');
+        quizOverlay.classList.remove('show');
+        quizCard.classList.remove('show');
+        quizQuestionStep.classList.add('active');
+        quizResponseStep.classList.remove('active');
+        quizResult.textContent = '';
+        audio.muted = true;
+        loadVideo(0);
+      });
+
+      nextVideoBtn.addEventListener('click', () => {
+        const currentVideo = videoPlaylist[currentVideoIndex];
+        if (currentVideo && currentVideo.title === 'snoopydupydoo') {
+          showQuiz();
+        } else {
+          const nextIndex = (currentVideoIndex + 1) % videoPlaylist.length;
+          loadVideo(nextIndex);
+        }
+      });
+
+      function showQuiz() {
+        videoOverlay.classList.remove('show');
+        videoCard.classList.remove('show');
+        quizOverlay.classList.add('show');
+        quizCard.classList.add('show');
+        quizQuestionStep.classList.add('active');
+        quizResponseStep.classList.remove('active');
+        quizResult.textContent = '';
+        surpriseVideo.pause();
+        surpriseVideo.currentTime = 0;
+        surpriseVideo.muted = true;
+        audio.currentTime = 0;
+        audio.play().catch(() => {});
+      }
+
+      surpriseVideo.addEventListener('ended', () => {
+        const currentVideo = videoPlaylist[currentVideoIndex];
+        if (currentVideo && currentVideo.title === 'snoopydupydoo') {
+          showQuiz();
+        } else {
+          const nextIndex = currentVideoIndex + 1;
+          loadVideo(nextIndex);
+        }
+      });
+
+      quizOptions.forEach((option) => {
+        option.addEventListener('click', () => {
+          const answer = option.dataset.answer;
+          if (answer === 'yes') {
+            yayAudio.currentTime = 0;
+            yayAudio.play().catch(() => {});
+          }
+          quizResult.textContent = answer === 'yes'
+            ? 'ANJAYYYYYYYYYYY THANK YOU BANGETTT SAYA SUKA SEKALIEE. Jangan lupa di SS yah bang 👍'
+            : 'WKWKWKWK im sorry yah 😅, tapi aku tetep seneng kamu udah mau liat hadiahku 😁';
+          quizQuestionStep.classList.remove('active');
+          quizResponseStep.classList.add('active');
+        });
+      });
+
+      quizCloseBtn.addEventListener('click', () => {
+        quizOverlay.classList.remove('show');
+        quizCard.classList.remove('show');
+        quizQuestionStep.classList.add('active');
+        quizResponseStep.classList.remove('active');
+        quizResult.textContent = '';
+      });
+    </script>
+  </body>
+</html>
